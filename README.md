@@ -60,6 +60,10 @@ CareerTrack is a React-based web application that helps users manage and track t
 
 Through this project, I practised React components, state management using hooks, event handling, CRUD operations, search and filtering, and browser Local Storage.
 
+## Project Screenshot
+
+![CareerTrack Dashboard](careertrack-dashboard.png)
+
 ## Developed By
 
 **Shikha**  
