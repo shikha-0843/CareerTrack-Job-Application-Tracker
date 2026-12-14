@@ -62,7 +62,7 @@ Through this project, I practised React components, state management using hooks
 
 ## Project Screenshot
 
-![CareerTrack Dashboard](careertrack-dashboard.png)
+![CareerTrack Dashboard](CareerTrackdashboard.png)
 
 ## Developed By
 
