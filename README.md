@@ -1,16 +1,66 @@
-# React + Vite
+# CareerTrack – Job Application Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+CareerTrack is a React-based web application that helps users manage and track their job applications in one place. It provides a simple dashboard to organize applications, update their status, and monitor job search progress.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Add new job applications.
+- Store company name, job role, and application date.
+- Track application status:
+  - Applied
+  - Interview
+  - Selected
+  - Rejected
+- Edit existing job applications.
+- Delete job applications.
+- Search applications by company name or job role.
+- Filter applications by status.
+- Dashboard with total application statistics.
+- Save application data using Local Storage.
+- Data remains available after refreshing the browser.
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- Local Storage
+- Vite
 
-## Expanding the ESLint configuration
+## Installation and Setup
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository:
+
+   `git clone https://github.com/shikha-0843/CareerTrack-Job-Application-Tracker.git`
+
+2. Open the project folder:
+
+   `cd CareerTrack-Job-Application-Tracker`
+
+3. Install dependencies:
+
+   `npm install`
+
+4. Start the development server:
+
+   `npm run dev`
+
+5. Open the local URL shown in the terminal.
+
+## Project Structure
+
+- `src/App.jsx` – Main application component.
+- `src/App.css` – Application styling.
+- `src/index.css` – Global styles.
+- `src/main.jsx` – Application entry point.
+- `public/` – Public assets.
+
+## Learning Outcomes
+
+Through this project, I practised React components, state management using hooks, event handling, CRUD operations, search and filtering, and browser Local Storage.
+
+## Developed By
+
+**Shikha**  
+MCA Graduate
